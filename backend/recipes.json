@@ -1,0 +1,565 @@
+[
+  {
+    "id": "bf1",
+    "mealType": "breakfast",
+    "name": "High-Protein Overnight Oats",
+    "prepMinutes": 5,
+    "cookMinutes": 0,
+    "tags": ["no-cook", "make-ahead"],
+    "baseMacros": { "calories": 460, "protein": 36, "carbs": 54, "fat": 11 },
+    "ingredients": [
+      { "name": "Rolled oats", "amount": 60, "unit": "g" },
+      { "name": "Vanilla whey protein", "amount": 25, "unit": "g" },
+      { "name": "Greek yogurt (2%)", "amount": 100, "unit": "g" },
+      { "name": "Skim milk", "amount": 120, "unit": "ml" },
+      { "name": "Chia seeds", "amount": 10, "unit": "g" },
+      { "name": "Fresh blueberries", "amount": 60, "unit": "g" }
+    ],
+    "steps": [
+      "Add rolled oats, whey protein, and chia seeds to a sealable jar or meal prep container.",
+      "Pour in the skim milk and scoop in the Greek yogurt, stirring thoroughly until no dry protein clumps remain.",
+      "Fold in half the blueberries, seal the lid, and refrigerate for at least 4 hours or overnight.",
+      "Top with the remaining blueberries right before eating."
+    ],
+    "storageTip": "Keeps fresh in the fridge for up to 4 days. Add a splash of milk before eating if it thickens too much."
+  },
+  {
+    "id": "bf2",
+    "mealType": "breakfast",
+    "name": "Spinach & Feta Egg Scramble with Toast",
+    "prepMinutes": 5,
+    "cookMinutes": 8,
+    "tags": ["quick", "savory"],
+    "baseMacros": { "calories": 420, "protein": 38, "carbs": 36, "fat": 14 },
+    "ingredients": [
+      { "name": "Whole eggs", "amount": 2, "unit": "eggs" },
+      { "name": "Liquid egg whites", "amount": 150, "unit": "g" },
+      { "name": "Whole-wheat bread", "amount": 2, "unit": "slices" },
+      { "name": "Crumbled feta cheese", "amount": 20, "unit": "g" },
+      { "name": "Fresh spinach", "amount": 60, "unit": "g" },
+      { "name": "Salt and black pepper", "amount": 0, "unit": "to taste" }
+    ],
+    "steps": [
+      "Whisk whole eggs and egg whites together in a bowl with salt and black pepper.",
+      "Heat a lightly sprayed non-stick skillet over medium heat and wilt the spinach for 60 seconds.",
+      "Pour in the egg mixture and gently push with a spatula until soft curds form.",
+      "Turn off the heat, fold in the crumbled feta, and serve beside toasted whole-wheat bread."
+    ],
+    "storageTip": "Best cooked fresh; pre-portion eggs and spinach in containers for fast morning cooking."
+  },
+  {
+    "id": "bf3",
+    "mealType": "breakfast",
+    "name": "Protein Banana Oat Pancakes",
+    "prepMinutes": 5,
+    "cookMinutes": 10,
+    "tags": ["sweet", "freezer-friendly"],
+    "baseMacros": { "calories": 480, "protein": 35, "carbs": 62, "fat": 10 },
+    "ingredients": [
+      { "name": "Ripe banana", "amount": 100, "unit": "g" },
+      { "name": "Rolled oats", "amount": 55, "unit": "g" },
+      { "name": "Vanilla whey protein", "amount": 25, "unit": "g" },
+      { "name": "Whole egg", "amount": 1, "unit": "eggs" },
+      { "name": "Liquid egg whites", "amount": 80, "unit": "g" },
+      { "name": "Skim milk", "amount": 50, "unit": "ml" },
+      { "name": "Baking powder", "amount": 4, "unit": "g" }
+    ],
+    "steps": [
+      "Blend oats, banana, whey protein, whole egg, egg whites, milk, and baking powder until smooth.",
+      "Let the batter rest for 2 minutes so the oats absorb liquid and thicken.",
+      "Heat a lightly greased pan over medium-low heat and pour small circles of batter.",
+      "Cook 2 minutes until bubbles appear, flip carefully, and cook another 60–90 seconds."
+    ],
+    "storageTip": "Stack cooked pancakes with parchment paper in the fridge (4 days) or freezer (2 months). Reheat in a toaster."
+  },
+  {
+    "id": "bf4",
+    "mealType": "breakfast",
+    "name": "Labneh, Boiled Eggs & Za'atar Pita Box",
+    "prepMinutes": 5,
+    "cookMinutes": 10,
+    "tags": ["make-ahead", "savory"],
+    "baseMacros": { "calories": 475, "protein": 30, "carbs": 44, "fat": 20 },
+    "ingredients": [
+      { "name": "Hard-boiled eggs", "amount": 3, "unit": "eggs" },
+      { "name": "Strained labneh", "amount": 60, "unit": "g" },
+      { "name": "Whole-wheat pita bread", "amount": 1, "unit": "pita" },
+      { "name": "Cucumber and tomato", "amount": 100, "unit": "g" },
+      { "name": "Olive oil", "amount": 5, "unit": "ml" },
+      { "name": "Za'atar spice", "amount": 0, "unit": "to taste" }
+    ],
+    "steps": [
+      "Place eggs in boiling water for 9–10 minutes, then transfer straight into cold water to cool and peel.",
+      "Spoon labneh into a small compartment, drizzle with olive oil, and sprinkle za'atar on top.",
+      "Slice cucumber and tomato into bite-sized pieces and pack alongside the peeled eggs and pita bread."
+    ],
+    "storageTip": "Pack pita in a separate zip bag so it stays soft; boiled eggs keep 4–5 days chilled."
+  },
+  {
+    "id": "bf5",
+    "mealType": "breakfast",
+    "name": "Greek Yogurt Berry Granola Bowl",
+    "prepMinutes": 3,
+    "cookMinutes": 0,
+    "tags": ["no-cook", "quick"],
+    "baseMacros": { "calories": 430, "protein": 34, "carbs": 50, "fat": 10 },
+    "ingredients": [
+      { "name": "Plain Greek yogurt (0%)", "amount": 250, "unit": "g" },
+      { "name": "Vanilla whey protein", "amount": 15, "unit": "g" },
+      { "name": "Low-sugar oat granola", "amount": 40, "unit": "g" },
+      { "name": "Mixed berries", "amount": 80, "unit": "g" },
+      { "name": "Honey", "amount": 10, "unit": "g" }
+    ],
+    "steps": [
+      "Stir whey protein directly into the Greek yogurt until completely smooth and creamy.",
+      "Transfer to a bowl or meal prep container and top with mixed berries.",
+      "Keep granola in a separate small pouch and pour over right before eating so it stays crunchy.",
+      "Drizzle with honey and serve."
+    ],
+    "storageTip": "Yogurt + protein base stays fresh for 3–4 days refrigerated."
+  },
+  {
+    "id": "bf6",
+    "mealType": "breakfast",
+    "name": "Chicken Sausage & Potato Breakfast Hash",
+    "prepMinutes": 8,
+    "cookMinutes": 18,
+    "tags": ["high-energy", "savory"],
+    "baseMacros": { "calories": 510, "protein": 36, "carbs": 48, "fat": 19 },
+    "ingredients": [
+      { "name": "Lean chicken sausage", "amount": 120, "unit": "g" },
+      { "name": "Diced potatoes", "amount": 180, "unit": "g" },
+      { "name": "Whole eggs", "amount": 2, "unit": "eggs" },
+      { "name": "Bell pepper and onion", "amount": 100, "unit": "g" },
+      { "name": "Olive oil", "amount": 5, "unit": "ml" },
+      { "name": "Paprika and garlic powder", "amount": 0, "unit": "to taste" }
+    ],
+    "steps": [
+      "Cut potatoes into small 1 cm cubes and microwave for 3 minutes to cut pan-cooking time.",
+      "Heat olive oil in a large skillet over medium-high heat and sauté potatoes with paprika and garlic powder until golden.",
+      "Add sliced chicken sausage, bell pepper, and onion; cook 5–6 minutes until browned.",
+      "Push the hash aside, cook eggs to your liking, and serve together."
+    ],
+    "storageTip": "Hash base keeps 4 days in the fridge and reheats cleanly in a skillet or air fryer."
+  },
+  {
+    "id": "lu1",
+    "mealType": "lunch",
+    "name": "Classic Grilled Chicken & Jasmine Rice",
+    "prepMinutes": 10,
+    "cookMinutes": 18,
+    "tags": ["staple", "make-ahead"],
+    "baseMacros": { "calories": 560, "protein": 48, "carbs": 68, "fat": 10 },
+    "ingredients": [
+      { "name": "Skinless chicken breast", "amount": 180, "unit": "g" },
+      { "name": "Jasmine rice (uncooked)", "amount": 75, "unit": "g" },
+      { "name": "Broccoli florets", "amount": 120, "unit": "g" },
+      { "name": "Olive oil", "amount": 5, "unit": "ml" },
+      { "name": "Paprika, garlic powder & salt", "amount": 0, "unit": "to taste" }
+    ],
+    "steps": [
+      "Rinse jasmine rice, then simmer with a 1:1.5 rice-to-water ratio covered on low for 12–15 minutes.",
+      "Coat chicken breast in olive oil and spices, then grill or pan-sear 5–6 minutes per side until cooked through (74°C internal).",
+      "Steam or microwave broccoli florets for 3–4 minutes until bright green and crisp-tender.",
+      "Rest chicken 3 minutes, slice, and portion over rice with broccoli."
+    ],
+    "storageTip": "Keeps 4 days in airtight containers. Sprinkle a teaspoon of water over rice before microwaving."
+  },
+  {
+    "id": "lu2",
+    "mealType": "lunch",
+    "name": "Lemon Garlic Chicken Pasta Prep",
+    "prepMinutes": 8,
+    "cookMinutes": 16,
+    "tags": ["high-carb", "make-ahead"],
+    "baseMacros": { "calories": 590, "protein": 46, "carbs": 72, "fat": 13 },
+    "ingredients": [
+      { "name": "Chicken breast", "amount": 170, "unit": "g" },
+      { "name": "Whole-wheat penne (dry)", "amount": 85, "unit": "g" },
+      { "name": "Cherry tomatoes", "amount": 100, "unit": "g" },
+      { "name": "Fresh spinach", "amount": 50, "unit": "g" },
+      { "name": "Grated parmesan", "amount": 15, "unit": "g" },
+      { "name": "Olive oil", "amount": 5, "unit": "ml" },
+      { "name": "Lemon juice", "amount": 15, "unit": "ml" }
+    ],
+    "steps": [
+      "Boil whole-wheat penne in salted water until al dente, reserving 40 ml of pasta water before draining.",
+      "Cube chicken breast, season with garlic powder, salt, and pepper, and cook in olive oil until golden.",
+      "Toss halved cherry tomatoes and spinach into the pan for 2 minutes until softened.",
+      "Combine drained pasta, chicken, lemon juice, parmesan, and a splash of pasta water to coat."
+    ],
+    "storageTip": "Stores 4 days chilled; add a splash of water when reheating to keep the sauce glossy."
+  },
+  {
+    "id": "lu3",
+    "mealType": "lunch",
+    "name": "Spicy Lean Beef Burrito Bowl",
+    "prepMinutes": 10,
+    "cookMinutes": 18,
+    "tags": ["bulk-friendly", "make-ahead"],
+    "baseMacros": { "calories": 610, "protein": 45, "carbs": 66, "fat": 18 },
+    "ingredients": [
+      { "name": "Lean ground beef (93/7)", "amount": 160, "unit": "g" },
+      { "name": "White or brown rice (uncooked)", "amount": 65, "unit": "g" },
+      { "name": "Cooked black beans", "amount": 70, "unit": "g" },
+      { "name": "Sweet corn kernels", "amount": 40, "unit": "g" },
+      { "name": "Tomato salsa", "amount": 50, "unit": "g" },
+      { "name": "Olive oil", "amount": 5, "unit": "ml" },
+      { "name": "Cumin, chili powder & salt", "amount": 0, "unit": "to taste" }
+    ],
+    "steps": [
+      "Cook rice according to package directions while prepping the beef.",
+      "Brown ground beef in olive oil over medium-high heat, breaking it into small crumbles.",
+      "Stir in cumin, chili powder, salt, drained black beans, and corn; simmer 3 minutes.",
+      "Layer rice in meal prep containers, top with the beef mixture, and add cold salsa right before serving."
+    ],
+    "storageTip": "Keep salsa in a separate small cup if you prefer heating the bowl hot; stores 4 days."
+  },
+  {
+    "id": "lu4",
+    "mealType": "lunch",
+    "name": "Mediterranean Tuna & Chickpea Salad",
+    "prepMinutes": 8,
+    "cookMinutes": 0,
+    "tags": ["no-cook", "cut-friendly"],
+    "baseMacros": { "calories": 480, "protein": 40, "carbs": 45, "fat": 15 },
+    "ingredients": [
+      { "name": "Canned tuna in water (drained)", "amount": 150, "unit": "g" },
+      { "name": "Cooked chickpeas", "amount": 110, "unit": "g" },
+      { "name": "Cucumber and tomatoes", "amount": 120, "unit": "g" },
+      { "name": "Red onion", "amount": 30, "unit": "g" },
+      { "name": "Crumbled feta cheese", "amount": 15, "unit": "g" },
+      { "name": "Olive oil", "amount": 10, "unit": "ml" },
+      { "name": "Lemon juice", "amount": 15, "unit": "ml" }
+    ],
+    "steps": [
+      "Drain tuna thoroughly and flake it with a fork into a large mixing bowl.",
+      "Rinse chickpeas and add them along with diced cucumber, tomato, and finely chopped red onion.",
+      "Whisk olive oil, lemon juice, salt, pepper, and dried oregano together; pour over the salad.",
+      "Toss gently and finish with crumbled feta cheese."
+    ],
+    "storageTip": "Ideal cold lunch with zero microwave needed. Keeps 3 days refrigerated."
+  },
+  {
+    "id": "lu5",
+    "mealType": "lunch",
+    "name": "Teriyaki Chicken & Sweet Potato Box",
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "tags": ["make-ahead", "clean-carbs"],
+    "baseMacros": { "calories": 540, "protein": 44, "carbs": 66, "fat": 11 },
+    "ingredients": [
+      { "name": "Chicken breast", "amount": 175, "unit": "g" },
+      { "name": "Sweet potato", "amount": 250, "unit": "g" },
+      { "name": "Green beans", "amount": 100, "unit": "g" },
+      { "name": "Low-sodium soy sauce", "amount": 15, "unit": "ml" },
+      { "name": "Honey", "amount": 12, "unit": "g" },
+      { "name": "Sesame oil", "amount": 4, "unit": "ml" },
+      { "name": "Minced garlic and ginger", "amount": 0, "unit": "to taste" }
+    ],
+    "steps": [
+      "Cube sweet potatoes, toss lightly with seasoning, and bake or air-fry at 200°C for 20–22 minutes until tender.",
+      "Whisk soy sauce, honey, sesame oil, garlic, and ginger in a small bowl to make the glaze.",
+      "Sear diced chicken breast in a hot skillet until browned, then pour in the glaze and reduce until sticky.",
+      "Blanch or steam green beans for 3 minutes and pack all components side by side."
+    ],
+    "storageTip": "Stores well for up to 4 days; sweet potatoes hold texture better than white potatoes."
+  },
+  {
+    "id": "lu6",
+    "mealType": "lunch",
+    "name": "Shawarma-Spiced Chicken Wrap & Slaw",
+    "prepMinutes": 10,
+    "cookMinutes": 12,
+    "tags": ["portable", "high-protein"],
+    "baseMacros": { "calories": 530, "protein": 45, "carbs": 54, "fat": 15 },
+    "ingredients": [
+      { "name": "Chicken breast", "amount": 165, "unit": "g" },
+      { "name": "Large whole-wheat tortilla", "amount": 1, "unit": "wrap" },
+      { "name": "Plain Greek yogurt (0%)", "amount": 50, "unit": "g" },
+      { "name": "Shredded cabbage and pickles", "amount": 80, "unit": "g" },
+      { "name": "Olive oil", "amount": 5, "unit": "ml" },
+      { "name": "Shawarma spice blend & garlic", "amount": 0, "unit": "to taste" }
+    ],
+    "steps": [
+      "Slice chicken breast into thin strips and toss with olive oil and shawarma spice blend.",
+      "Pan-sear over high heat for 6–8 minutes until lightly charred and fully cooked.",
+      "Mix Greek yogurt with grated garlic, lemon, and a pinch of salt for a light garlic sauce.",
+      "Spread sauce on the tortilla, layer chicken, cabbage, and pickles, then roll tightly and toast seam-side down."
+    ],
+    "storageTip": "Wrap tightly in foil to take to class or work; keeps 2–3 days if sauce is spread lightly."
+  },
+  {
+    "id": "sn1",
+    "mealType": "snack",
+    "name": "Peanut Butter Whey Protein Shake",
+    "prepMinutes": 2,
+    "cookMinutes": 0,
+    "tags": ["post-workout", "quick"],
+    "baseMacros": { "calories": 360, "protein": 32, "carbs": 28, "fat": 13 },
+    "ingredients": [
+      { "name": "Whey protein powder", "amount": 30, "unit": "g" },
+      { "name": "Skim milk", "amount": 250, "unit": "ml" },
+      { "name": "Natural peanut butter", "amount": 20, "unit": "g" },
+      { "name": "Banana", "amount": 60, "unit": "g" },
+      { "name": "Ice cubes", "amount": 0, "unit": "to taste" }
+    ],
+    "steps": [
+      "Pour skim milk into a blender first so protein powder does not stick to the blades.",
+      "Add whey protein, peanut butter, banana, and a handful of ice cubes.",
+      "Blend on high for 20–30 seconds until smooth and frothy."
+    ],
+    "storageTip": "Drink right away or keep chilled in a shaker for up to 12 hours; shake well before drinking."
+  },
+  {
+    "id": "sn2",
+    "mealType": "snack",
+    "name": "Cottage Cheese, Pineapple & Almonds",
+    "prepMinutes": 3,
+    "cookMinutes": 0,
+    "tags": ["no-cook", "slow-digesting"],
+    "baseMacros": { "calories": 310, "protein": 28, "carbs": 25, "fat": 11 },
+    "ingredients": [
+      { "name": "Low-fat cottage cheese", "amount": 200, "unit": "g" },
+      { "name": "Diced pineapple", "amount": 110, "unit": "g" },
+      { "name": "Raw almonds", "amount": 15, "unit": "g" },
+      { "name": "Cinnamon", "amount": 0, "unit": "to taste" }
+    ],
+    "steps": [
+      "Spoon cottage cheese into a small container or bowl.",
+      "Top with diced pineapple and dust lightly with cinnamon.",
+      "Store almonds separately until eating so they stay crunchy."
+    ],
+    "storageTip": "Great late-evening or mid-afternoon snack; keeps 3 days chilled."
+  },
+  {
+    "id": "sn3",
+    "mealType": "snack",
+    "name": "Rice Cakes, Banana & Whey Pre-Workout",
+    "prepMinutes": 2,
+    "cookMinutes": 0,
+    "tags": ["pre-workout", "low-fat"],
+    "baseMacros": { "calories": 290, "protein": 24, "carbs": 42, "fat": 3 },
+    "ingredients": [
+      { "name": "Plain rice cakes", "amount": 3, "unit": "pieces" },
+      { "name": "Ripe banana", "amount": 90, "unit": "g" },
+      { "name": "Honey", "amount": 10, "unit": "g" },
+      { "name": "Whey protein powder (in water)", "amount": 25, "unit": "g" },
+      { "name": "Sea salt pinch", "amount": 0, "unit": "to taste" }
+    ],
+    "steps": [
+      "Slice the banana into thin coins and arrange evenly across the rice cakes.",
+      "Drizzle with honey and add a tiny pinch of sea salt for pre-workout electrolytes.",
+      "Shake whey protein with 250 ml cold water on the side and enjoy 45–60 minutes before lifting."
+    ],
+    "storageTip": "Assemble right before eating so rice cakes stay crisp."
+  },
+  {
+    "id": "sn4",
+    "mealType": "snack",
+    "name": "No-Bake Oat & Protein Energy Bites",
+    "prepMinutes": 10,
+    "cookMinutes": 0,
+    "tags": ["portable", "make-ahead"],
+    "baseMacros": { "calories": 340, "protein": 20, "carbs": 36, "fat": 13 },
+    "ingredients": [
+      { "name": "Rolled oats", "amount": 35, "unit": "g" },
+      { "name": "Whey protein powder", "amount": 18, "unit": "g" },
+      { "name": "Natural peanut butter", "amount": 20, "unit": "g" },
+      { "name": "Honey", "amount": 12, "unit": "g" },
+      { "name": "Dark chocolate chips", "amount": 8, "unit": "g" }
+    ],
+    "steps": [
+      "Combine oats, whey protein, peanut butter, honey, and chocolate chips in a bowl.",
+      "Mix thoroughly with a spatula or damp hands, adding 1 teaspoon of water if the dough feels crumbly.",
+      "Roll tightly into 2–3 bite-sized balls and chill for 30 minutes to firm up."
+    ],
+    "storageTip": "Make a 4x batch at once; stores 6–7 days in a sealed fridge container."
+  },
+  {
+    "id": "sn5",
+    "mealType": "snack",
+    "name": "Light Tuna & Whole-Grain Crackers",
+    "prepMinutes": 5,
+    "cookMinutes": 0,
+    "tags": ["savory", "cut-friendly"],
+    "baseMacros": { "calories": 280, "protein": 30, "carbs": 24, "fat": 7 },
+    "ingredients": [
+      { "name": "Canned tuna in water (drained)", "amount": 100, "unit": "g" },
+      { "name": "Plain Greek yogurt (0%)", "amount": 30, "unit": "g" },
+      { "name": "Whole-grain crackers", "amount": 35, "unit": "g" },
+      { "name": "Diced celery", "amount": 30, "unit": "g" },
+      { "name": "Mustard, lemon & black pepper", "amount": 0, "unit": "to taste" }
+    ],
+    "steps": [
+      "Drain the tuna well and mix with Greek yogurt instead of mayo to save fat calories.",
+      "Fold in finely diced celery, a dab of mustard, lemon juice, and black pepper.",
+      "Pack crackers separately so they stay crispy until snack time."
+    ],
+    "storageTip": "Keep tuna salad cold; stays fresh for up to 3 days."
+  },
+  {
+    "id": "sn6",
+    "mealType": "snack",
+    "name": "Spiced Crispy Chickpeas & Protein Drink",
+    "prepMinutes": 5,
+    "cookMinutes": 20,
+    "tags": ["crunchy", "high-fiber"],
+    "baseMacros": { "calories": 350, "protein": 27, "carbs": 41, "fat": 9 },
+    "ingredients": [
+      { "name": "Cooked chickpeas (patted dry)", "amount": 110, "unit": "g" },
+      { "name": "Olive oil", "amount": 5, "unit": "ml" },
+      { "name": "Whey protein powder", "amount": 25, "unit": "g" },
+      { "name": "Skim milk", "amount": 100, "unit": "ml" },
+      { "name": "Smoked paprika, cumin & salt", "amount": 0, "unit": "to taste" }
+    ],
+    "steps": [
+      "Pat chickpeas completely dry with a clean towel so they crisp rather than steam.",
+      "Toss with olive oil, smoked paprika, cumin, and salt; air-fry or bake at 200°C for 18–20 minutes, shaking halfway.",
+      "Shake whey protein with skim milk plus 150 ml cold water to pair with the crunchy chickpeas."
+    ],
+    "storageTip": "Store cooled chickpeas in an open-lid jar for 2 days to keep them crunchy."
+  },
+  {
+    "id": "dn1",
+    "mealType": "dinner",
+    "name": "Baked Salmon, Quinoa & Asparagus",
+    "prepMinutes": 8,
+    "cookMinutes": 16,
+    "tags": ["omega-3", "clean"],
+    "baseMacros": { "calories": 570, "protein": 42, "carbs": 45, "fat": 25 },
+    "ingredients": [
+      { "name": "Salmon fillet", "amount": 165, "unit": "g" },
+      { "name": "Quinoa (uncooked)", "amount": 60, "unit": "g" },
+      { "name": "Asparagus spears", "amount": 120, "unit": "g" },
+      { "name": "Olive oil", "amount": 6, "unit": "ml" },
+      { "name": "Lemon juice, dill & salt", "amount": 0, "unit": "to taste" }
+    ],
+    "steps": [
+      "Rinse quinoa and simmer with double the water for 14–15 minutes until fluffy.",
+      "Place salmon and trimmed asparagus on a lined sheet pan; brush with olive oil, lemon juice, salt, and dill.",
+      "Bake at 200°C for 12–14 minutes until salmon flakes easily with a fork.",
+      "Serve over warm quinoa with a fresh squeeze of lemon."
+    ],
+    "storageTip": "Cooked salmon keeps best up to 3 days refrigerated; reheat gently at lower microwave power."
+  },
+  {
+    "id": "dn2",
+    "mealType": "dinner",
+    "name": "Garlic Herb Beef & Baby Potato Skillet",
+    "prepMinutes": 10,
+    "cookMinutes": 22,
+    "tags": ["bulk-friendly", "one-pan"],
+    "baseMacros": { "calories": 580, "protein": 44, "carbs": 50, "fat": 22 },
+    "ingredients": [
+      { "name": "Lean beef sirloin strips", "amount": 170, "unit": "g" },
+      { "name": "Baby potatoes (halved)", "amount": 220, "unit": "g" },
+      { "name": "Green bell pepper", "amount": 100, "unit": "g" },
+      { "name": "Olive oil", "amount": 8, "unit": "ml" },
+      { "name": "Garlic, rosemary & black pepper", "amount": 0, "unit": "to taste" }
+    ],
+    "steps": [
+      "Boil or microwave halved baby potatoes for 6 minutes until nearly fork-tender.",
+      "Sear beef strips in half the olive oil over high heat for 2–3 minutes; remove and set aside.",
+      "Brown the potatoes and sliced bell pepper in the remaining oil with minced garlic and rosemary.",
+      "Return the beef to the skillet for 1 minute to warm through and absorb the pan juices."
+    ],
+    "storageTip": "Keeps 4 days in the fridge; quick 2-minute skillet reheat restores crispness."
+  },
+  {
+    "id": "dn3",
+    "mealType": "dinner",
+    "name": "Chicken Stir-Fry with Egg Noodles",
+    "prepMinutes": 10,
+    "cookMinutes": 12,
+    "tags": ["quick", "high-carb"],
+    "baseMacros": { "calories": 540, "protein": 44, "carbs": 62, "fat": 13 },
+    "ingredients": [
+      { "name": "Chicken breast (sliced)", "amount": 165, "unit": "g" },
+      { "name": "Dry egg noodles", "amount": 75, "unit": "g" },
+      { "name": "Mixed stir-fry vegetables", "amount": 150, "unit": "g" },
+      { "name": "Low-sodium soy sauce", "amount": 15, "unit": "ml" },
+      { "name": "Sesame oil", "amount": 6, "unit": "ml" },
+      { "name": "Garlic and ginger", "amount": 0, "unit": "to taste" }
+    ],
+    "steps": [
+      "Cook egg noodles according to packet instructions, drain, and rinse briefly with cool water to stop clumping.",
+      "Stir-fry sliced chicken in sesame oil over high heat for 5–6 minutes until cooked through.",
+      "Toss in stir-fry veggies, garlic, and ginger for 3 minutes until crisp-tender.",
+      "Add drained noodles and soy sauce, tossing constantly for 90 seconds over high heat."
+    ],
+    "storageTip": "Keeps 3–4 days chilled; add a teaspoon of water before reheating."
+  },
+  {
+    "id": "dn4",
+    "mealType": "dinner",
+    "name": "Turkey Meatballs & Whole-Wheat Spaghetti",
+    "prepMinutes": 12,
+    "cookMinutes": 20,
+    "tags": ["comfort", "freezer-friendly"],
+    "baseMacros": { "calories": 560, "protein": 45, "carbs": 65, "fat": 13 },
+    "ingredients": [
+      { "name": "Lean ground turkey (or chicken)", "amount": 170, "unit": "g" },
+      { "name": "Whole-wheat spaghetti (dry)", "amount": 75, "unit": "g" },
+      { "name": "Marinara tomato sauce", "amount": 120, "unit": "g" },
+      { "name": "Liquid egg white", "amount": 30, "unit": "g" },
+      { "name": "Grated parmesan", "amount": 12, "unit": "g" },
+      { "name": "Italian herbs, garlic & salt", "amount": 0, "unit": "to taste" }
+    ],
+    "steps": [
+      "Mix ground turkey, egg white, Italian herbs, garlic powder, and salt; roll into 5–6 even meatballs.",
+      "Bake at 200°C for 16–18 minutes (or air-fry 12 minutes) until cooked through.",
+      "Boil whole-wheat spaghetti in salted water until al dente, then drain.",
+      "Warm marinara sauce in a pot, simmer the cooked meatballs in it for 2 minutes, and serve over pasta with parmesan."
+    ],
+    "storageTip": "Meatballs freeze nicely for up to 2 months; fridge life is 4 days."
+  },
+  {
+    "id": "dn5",
+    "mealType": "dinner",
+    "name": "Grilled Kofta Plate with Bulgur & Salad",
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "tags": ["savory", "make-ahead"],
+    "baseMacros": { "calories": 555, "protein": 41, "carbs": 51, "fat": 21 },
+    "ingredients": [
+      { "name": "Lean ground beef (90/10)", "amount": 150, "unit": "g" },
+      { "name": "Coarse bulgur (uncooked)", "amount": 65, "unit": "g" },
+      { "name": "Finely diced onion & parsley", "amount": 40, "unit": "g" },
+      { "name": "Tomato and cucumber salad", "amount": 120, "unit": "g" },
+      { "name": "Olive oil", "amount": 5, "unit": "ml" },
+      { "name": "Seven-spice blend & salt", "amount": 0, "unit": "to taste" }
+    ],
+    "steps": [
+      "Mix ground beef with onion, parsley, seven-spice blend, and salt; shape into finger-length kofta patties.",
+      "Simmer coarse bulgur with 130 ml water and a pinch of salt, covered on low, for 12–14 minutes.",
+      "Grill or pan-sear kofta patties in olive oil for 3–4 minutes per side until browned.",
+      "Plate alongside fluffy bulgur and fresh tomato-cucumber salad."
+    ],
+    "storageTip": "Pack fresh salad separately from the kofta and bulgur for easy reheating; keeps 4 days."
+  },
+  {
+    "id": "dn6",
+    "mealType": "dinner",
+    "name": "High-Protein Red Lentil & Chicken Stew",
+    "prepMinutes": 8,
+    "cookMinutes": 24,
+    "tags": ["budget", "cut-friendly"],
+    "baseMacros": { "calories": 500, "protein": 46, "carbs": 56, "fat": 10 },
+    "ingredients": [
+      { "name": "Chicken breast (diced)", "amount": 140, "unit": "g" },
+      { "name": "Dry red lentils (rinsed)", "amount": 65, "unit": "g" },
+      { "name": "Diced canned tomatoes", "amount": 120, "unit": "g" },
+      { "name": "Carrot and onion (diced)", "amount": 100, "unit": "g" },
+      { "name": "Olive oil", "amount": 5, "unit": "ml" },
+      { "name": "Cumin, turmeric & black pepper", "amount": 0, "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat olive oil in a pot and soften diced carrot and onion for 4 minutes with cumin and turmeric.",
+      "Add diced chicken breast and stir for 3 minutes until lightly sealed on the outside.",
+      "Pour in rinsed red lentils, diced tomatoes, and 300 ml water or broth; bring to a boil.",
+      "Reduce heat to low and simmer uncovered 15–18 minutes until lentils break down into a thick stew."
+    ],
+    "storageTip": "Tastes even better the next day! Keeps 5 days refrigerated or freezes for 3 months."
+  }
+]
