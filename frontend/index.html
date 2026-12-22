@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MacroChef — Smart Macro &amp; Meal Prep Planner</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-logo">M</div>
+      <div>
+        <h1>MacroChef</h1>
+        <p class="subtitle">Decoupled Macro Calculator &amp; Meal Prep Planner</p>
+      </div>
+    </div>
+    <div id="api-status" class="status-pill checking">Checking API...</div>
+  </header>
+
+  <main class="container">
+    <!-- INPUT SECTION -->
+    <section class="card">
+      <div class="section-head">
+        <h2>1. Your Stats &amp; Goal</h2>
+        <button type="button" id="demo-fill-btn" class="btn-ghost">Quick Demo Fill</button>
+      </div>
+
+      <form id="macro-form" novalidate>
+        <div class="grid-inputs">
+          <label>
+            Weight (kg)
+            <input type="number" id="weight" min="30" max="250" step="0.5" placeholder="e.g. 78" required />
+          </label>
+          <label>
+            Height (cm)
+            <input type="number" id="height" min="120" max="240" step="1" placeholder="e.g. 180" required />
+          </label>
+          <label>
+            Age
+            <input type="number" id="age" min="14" max="90" step="1" placeholder="e.g. 20" required />
+          </label>
+          <label>
+            Gender
+            <select id="gender">
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+            </select>
+          </label>
+          <label class="span-2">
+            Activity Level
+            <select id="activity">
+              <option value="sedentary">Sedentary (desk/study, little exercise)</option>
+              <option value="light">Lightly active (1–3 workouts/week)</option>
+              <option value="moderate" selected>Moderately active (3–5 workouts/week)</option>
+              <option value="active">Very active (6–7 workouts/week)</option>
+              <option value="athlete">Athlete (intense daily training)</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="goal-group">
+          <span class="label-text">Goal</span>
+          <div class="goal-cards">
+            <button type="button" class="goal-card" data-goal="cut">
+              <strong>Cut</strong>
+              <span>Fat loss deficit</span>
+            </button>
+            <button type="button" class="goal-card" data-goal="maintain">
+              <strong>Maintain</strong>
+              <span>Hold physique</span>
+            </button>
+            <button type="button" class="goal-card active" data-goal="bulk">
+              <strong>Bulk</strong>
+              <span>Muscle surplus</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="error-banner" class="error-banner hidden"></div>
+
+        <button type="submit" id="submit-btn" class="btn-primary">
+          Calculate Macros &amp; Build Meal Plan
+        </button>
+      </form>
+    </section>
+
+    <!-- RESULTS DASHBOARD -->
+    <section id="results-section" class="hidden">
+      <div class="card">
+        <h2>2. Daily Targets</h2>
+        <div class="stats-grid">
+          <div class="stat-box accent">
+            <span class="stat-label">Target Calories</span>
+            <strong id="res-calories">—</strong>
+            <small id="res-adjustment"></small>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Protein</span>
+            <strong id="res-protein">—</strong>
+            <small>4 kcal / g</small>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Carbs</span>
+            <strong id="res-carbs">—</strong>
+            <small>4 kcal / g</small>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Fats</span>
+            <strong id="res-fat">—</strong>
+            <small>9 kcal / g</small>
+          </div>
+        </div>
+
+        <div class="meta-row">
+          <span>BMR: <strong id="res-bmr">—</strong> kcal</span>
+          <span>TDEE: <strong id="res-tdee">—</strong> kcal</span>
+        </div>
+
+        <div class="macro-bar" aria-label="Macro calorie split">
+          <div id="bar-protein" class="bar-segment protein"></div>
+          <div id="bar-carbs" class="bar-segment carbs"></div>
+          <div id="bar-fat" class="bar-segment fat"></div>
+        </div>
+        <div class="bar-legend">
+          <span><i class="dot protein"></i>Protein</span>
+          <span><i class="dot carbs"></i>Carbs</span>
+          <span><i class="dot fat"></i>Fats</span>
+        </div>
+      </div>
+
+      <!-- GENERATED MEAL PLAN -->
+      <div class="card">
+        <div class="section-head">
+          <h2>3. Scaled Daily Meal Plan</h2>
+          <div id="plan-totals-badge" class="totals-badge"></div>
+        </div>
+        <div id="meal-plan-grid" class="meal-grid"></div>
+      </div>
+    </section>
+
+    <!-- FULL RECIPE CATALOG -->
+    <section class="card">
+      <div class="section-head">
+        <h2>Recipe Library (<span id="catalog-count">0</span>)</h2>
+        <div class="filter-tabs" id="filter-tabs">
+          <button type="button" class="tab active" data-filter="all">All</button>
+          <button type="button" class="tab" data-filter="breakfast">Breakfast</button>
+          <button type="button" class="tab" data-filter="lunch">Lunch</button>
+          <button type="button" class="tab" data-filter="snack">Snacks</button>
+          <button type="button" class="tab" data-filter="dinner">Dinner</button>
+        </div>
+      </div>
+      <div id="catalog-grid" class="catalog-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Estimates use the Mifflin-St Jeor equation for educational and general fitness planning — not medical advice.
+  </footer>
+
+  <!-- COOKING INSTRUCTIONS MODAL -->
+  <div id="recipe-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <span id="modal-meal-type" class="pill"></span>
+          <h3 id="modal-title"></h3>
+        </div>
+        <button type="button" id="modal-close" class="btn-icon" aria-label="Close modal">×</button>
+      </div>
+      <div id="modal-meta" class="modal-meta"></div>
+      <h4>Ingredients</h4>
+      <ul id="modal-ingredients" class="ingredient-list"></ul>
+      <h4>How to Make It</h4>
+      <ol id="modal-steps" class="step-list"></ol>
+      <div id="modal-tip" class="tip-box"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
